@@ -1,6 +1,6 @@
 cask "moni" do
-  version "1.0.15"
-  sha256 "b40af96cded17c7eaef28aa718f779c541d0de7d32c6782db26c81cc5ed5875b"
+  version "1.0.16"
+  sha256 "ccf459349ac14441baa25bd00a6531f802295b69d576274793239d3cd8532e8e"
 
   url "https://github.com/moni-md/moni-releases/releases/download/v#{version}/Moni-#{version}-arm64.dmg"
   name "Moni"
